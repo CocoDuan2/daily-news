@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-12T15:25:17.348261+00:00",
-  "count": 1,
+  "generated_at": "2026-12-13T14:13:07.711968+00:00",
+  "count": 4,
   "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12T20:50:56+00:00",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-12T17:27:55+00:00",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
     {
       "source": "TechCrunch AI",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",

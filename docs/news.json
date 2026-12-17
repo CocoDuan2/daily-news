@@ -1,20 +1,27 @@
 {
-  "generated_at": "2026-12-16T12:07:32.922234+00:00",
-  "count": 2,
+  "generated_at": "2026-12-17T06:56:05.582414+00:00",
+  "count": 3,
   "items": [
     {
       "source": "TechCrunch AI",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "published": "2026-12-16T03:42:00+00:00",
-      "summary": "Muse app will be available only on iOS in India at launch"
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published": "2026-12-17T04:53:24+00:00",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
     },
     {
-      "source": "OpenAI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published": "2026-12-16T00:00:00+00:00",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      "source": "TechCrunch AI",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published": "2026-12-17T01:09:22+00:00",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their ow…"
     }
   ]
 }

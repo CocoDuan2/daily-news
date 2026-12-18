@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-17T06:56:05.582414+00:00",
+  "generated_at": "2026-12-18T06:19:41.165239+00:00",
   "count": 3,
   "items": [
     {
-      "source": "TechCrunch AI",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "published": "2026-12-17T04:53:24+00:00",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+      "source": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13+00:00",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
     },
     {
       "source": "TechCrunch AI",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "published": "2026-12-17T01:09:22+00:00",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T01:32:25+00:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
     },
     {
       "source": "TechCrunch AI",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "published": "2026-12-17T00:21:58+00:00",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their ow…"
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T01:02:00+00:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     }
   ]
 }
